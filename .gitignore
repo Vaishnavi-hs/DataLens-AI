@@ -1,0 +1,13 @@
+# Secrets and environment files
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Streamlit and editor files
+.streamlit/
+.vscode/
